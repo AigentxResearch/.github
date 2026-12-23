@@ -4,17 +4,19 @@
 
 We build open-source tools that let people inspect and correct what their AI agents remember. Created and maintained by [Ashish (@ashishnq)](https://github.com/ashishnq).
 
-## [Aigentx Memory](https://github.com/ashishnq/aigentx-memory)
+## Aigentx Memory
 
-**Hermes Agent integration · Development preview · MIT**
+**Hermes Agent integration · Private testing**
+
+The repository is private while we test the plugin. Public installation instructions will appear here when it’s ready.
 
 An agent remembers that you use a light editor theme. You switch to dark. What happens to the old answer?
 
 With Aigentx Memory, both values can share one setting key. Ordinary recall returns the current value. You can see why it matched, inspect previous versions and restore the earlier setting.
 
-Memory search runs locally in SQLite without an extra model call. Smart mode saves automatically. A cloud model can still receive facts added to its prompt. Use a test profile first.
+Memory search runs locally in SQLite without an extra model call. Recalled facts may reach your cloud model when they are added to its prompt.
 
-[Try the preview](https://github.com/ashishnq/aigentx-memory#try-it) · [Read the roadmap](https://github.com/AigentxResearch/.github/blob/main/ROADMAP.md) · [Propose an integration](https://github.com/ashishnq/aigentx-memory/issues/new?title=Integration%20proposal%3A%20)
+[Read the roadmap](https://github.com/AigentxResearch/.github/blob/main/ROADMAP.md)
 
 ### Maintaining an agent harness?
 
