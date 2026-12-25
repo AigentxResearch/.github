@@ -2,7 +2,7 @@
 
 This is a direction, not a release schedule. The current preview targets Hermes Agent. No other integration or official partnership is implied.
 
-## In private testing with Hermes
+## Available in the Hermes development preview
 
 - Local SQLite memory with scoped search and match explanations.
 - Version history and restore for keyed settings.

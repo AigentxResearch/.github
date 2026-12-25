@@ -4,11 +4,11 @@
 
 We build open-source tools that let people inspect and correct what their AI agents remember. Created and maintained by [Ashish (@ashishnq)](https://github.com/ashishnq).
 
-## Aigentx Memory
+## [Aigentx Memory](https://github.com/AigentxResearch/aigentx-memory)
 
-**Hermes Agent integration · Private testing**
+**Hermes Agent integration · Public development preview · MIT**
 
-The repository is private while we test the plugin. Public installation instructions will appear here when it’s ready.
+[View the source and installation instructions](https://github.com/AigentxResearch/aigentx-memory#try-it).
 
 An agent remembers that you use a light editor theme. You switch to dark. What happens to the old answer?
 
